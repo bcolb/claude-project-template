@@ -46,3 +46,11 @@ Sets tone, voice, and formatting preferences for both writing and code. Include 
 - [Anthropic Claude Documentation](https://docs.claude.com)
 - [Claude 101 Course](https://anthropic.skilljar.com/claude-101)
 - [4D Framework for AI Fluency](https://www.anthropic.com) — Delegation, Description, Discernment, Diligence
+
+## License
+
+MIT
+
+## Author
+
+Brice Colbert
